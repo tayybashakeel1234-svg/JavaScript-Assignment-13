@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Assignment 13 - JavaScript Systems</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>JavaScript Assignment #13</h1>
+<p>Grocery • Student Result • ATM • Restaurant • Salary</p>
+</header>
+
+<div class="grid">
+
+<!-- Grocery -->
+<div class="card">
+<h2>Grocery Bill Calculator</h2>
+
+<input type="number" id="itemCount" placeholder="Number of Items">
+
+<button onclick="createItemInputs()">Add Item Prices</button>
+
+<div id="items"></div>
+
+<button onclick="calculateBill()">Calculate Bill</button>
+
+<p id="billOutput"></p>
+</div>
+
+
+<!-- Student -->
+<div class="card">
+<h2>Student Result</h2>
+
+<input type="text" id="studentName" placeholder="Student Name">
+
+<button onclick="createMarks()">Enter Subject Marks</button>
+
+<div id="marksBox"></div>
+
+<button onclick="calculateResult()">Calculate Result</button>
+
+<p id="resultOutput"></p>
+
+</div>
+
+
+<!-- ATM -->
+<div class="card">
+
+<h2>ATM Withdrawal</h2>
+
+<p>Balance: 10000</p>
+
+<input type="number" id="withdrawAmount" placeholder="Enter Amount">
+
+<button onclick="withdrawMoney()">Withdraw</button>
+
+<p id="atmOutput"></p>
+
+</div>
+
+
+<!-- Restaurant -->
+<div class="card">
+
+<h2>Restaurant Order</h2>
+
+<select id="foodItem">
+
+<option value="burger">Burger - 500</option>
+<option value="pizza">Pizza - 1200</option>
+<option value="drink">Drink - 200</option>
+
+</select>
+
+<input type="number" id="quantity" placeholder="Quantity">
+
+<button onclick="calculateOrder()">Calculate Bill</button>
+
+<p id="orderOutput"></p>
+
+</div>
+
+
+<!-- Employee -->
+<div class="card">
+
+<h2>Employee Salary</h2>
+
+<input type="text" id="empName" placeholder="Employee Name">
+<input type="number" id="hours" placeholder="Hours Worked">
+
+<button onclick="calculateSalary()">Calculate Salary</button>
+
+<p id="salaryOutput"></p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
